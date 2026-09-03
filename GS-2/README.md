@@ -92,8 +92,7 @@ Finally, the current directory should contain the following folders:
     |---...
 ```
 
-Then, you need to rename the folder 'images_2' to 'images', since the resolution we are working with is close to 980x545.
-You can also avoid renaming by simply changing `factors = [1] * len(scenes)` to `factors = [2] * len(scenes)` in `./script/tanks_and_temples.py`. This modification will instruct the code to reshape the images upon loading during training.
+
 
 ### Your Own Dataset
 
