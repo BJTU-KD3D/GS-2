@@ -104,7 +104,7 @@ Our code is based on the excellent official repo for [3D Gaussian Splatting](htt
 
 ## Training
 
-Modify the dataset and output paths in run.sh. After pruning, set position_lr_init = 5e-6 and reset it every 5,000 iterations as a lightweight approximation of GSDO. In our experiments, this can offer faster optimization, with comparable quality in some settings.
+Modify the dataset and output paths in run.sh. In practice, increasing the position learning rate after pruning (e.g., setting position_lr_init = 5e-6) and resetting it to this value every 5,000 iterations can partially reproduce the effect of the third stage, serving as a lightweight approximation.
 
 ```shell
 
