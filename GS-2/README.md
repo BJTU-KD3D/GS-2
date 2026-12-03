@@ -104,7 +104,7 @@ Our code is based on the excellent official repo for [3D Gaussian Splatting](htt
 
 ## Training
 
-Modify the paths to dataset and output folder in the ```run.sh``` script. In practice, increasing the learning rate after pruning (e.g., setting `position_lr_init = 5e-6`) can partially reproduce the effect of the third stage, serving as a lightweight approximation.
+Modify the dataset and output paths in run.sh. After pruning, set position_lr_init = 5e-6 and reset it every 5,000 iterations as a lightweight approximation of GSDO. In our experiments, this can offer faster optimization, with comparable quality in some settings.
 
 ```shell
 
@@ -113,7 +113,7 @@ bash run.sh
 ```
 
 ## Pre-trained Models
-Trained models are now available [here](https://drive.google.com/file/d/1UWPlaA02wXMosi5o1cHjHDZ-8huE34WP/view?usp=drive_link). You can download these models and provide the paths in the render and evaluation codes to get the metrics. The metrics might not exactly match those in the paper since these are re-runs with different seeds.
+Trained models are now available [here](https://drive.google.com/file/d/1x71TRp3unpqnyrpf1VftWwXM6GUoSf6R/view?usp=drive_link). You can download these models and provide the paths in the render and evaluation codes to get the metrics. The metrics might not exactly match those in the paper since these are re-runs with different seeds.
 
 
 
