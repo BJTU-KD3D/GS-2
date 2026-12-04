@@ -21,7 +21,7 @@ cd GS-2
 If you have any questions, please open an issue or contact us at [yxb_2023@bjtu.edu.cn](mailto:yxb_2023@bjtu.edu.cn).
 
       
-16:54
+
 ### Citation:
 ```
 @article{yang2026gs2graphbasedspatialdistribution,
